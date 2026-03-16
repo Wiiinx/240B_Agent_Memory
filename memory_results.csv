@@ -1,0 +1,781 @@
+seed,query,category,gold_answer,hit,prompt_tokens,latency_ms,method
+0,What database do I like?,exact,PostgreSQL,1,507,0.01613800009181432,FullHistoryMemory
+0,Which programming language do I prefer?,exact,Python,1,507,0.015831000155230868,FullHistoryMemory
+0,Where do I live?,exact,New York,1,507,0.011512000128277577,FullHistoryMemory
+0,What is my job?,exact,backend engineer,1,507,0.011174000064784195,FullHistoryMemory
+0,What is my name?,exact,Yue,1,507,0.010791000022436492,FullHistoryMemory
+0,Which DB do I prefer?,paraphrase,PostgreSQL,1,507,0.010967999969579978,FullHistoryMemory
+0,What language do I usually use?,paraphrase,Python,1,507,0.010854000038307277,FullHistoryMemory
+0,What city am I based in?,paraphrase,New York,1,507,0.01057800000126008,FullHistoryMemory
+0,What do I do for work?,paraphrase,backend engineer,1,507,0.01078499985851522,FullHistoryMemory
+0,What am I called?,paraphrase,Yue,1,507,0.010409999958937988,FullHistoryMemory
+0,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,507,0.010316999805581872,FullHistoryMemory
+0,Not my friend's role — what is my job?,distractor,backend engineer,1,507,0.010278999980073422,FullHistoryMemory
+0,"Not where I traveled, where do I live?",distractor,New York,1,507,0.01032799991662614,FullHistoryMemory
+1,What database do I like?,exact,PostgreSQL,1,504,0.009890999990602722,FullHistoryMemory
+1,Which programming language do I prefer?,exact,Python,1,504,0.01126900019698951,FullHistoryMemory
+1,Where do I live?,exact,New York,1,504,0.010533000022405759,FullHistoryMemory
+1,What is my job?,exact,backend engineer,1,504,0.0105080000594171,FullHistoryMemory
+1,What is my name?,exact,Yue,1,504,0.01038300001710013,FullHistoryMemory
+1,Which DB do I prefer?,paraphrase,PostgreSQL,1,504,0.010224999869024032,FullHistoryMemory
+1,What language do I usually use?,paraphrase,Python,1,504,0.010403000032965792,FullHistoryMemory
+1,What city am I based in?,paraphrase,New York,1,504,0.01018900002236478,FullHistoryMemory
+1,What do I do for work?,paraphrase,backend engineer,1,504,0.010442999837323441,FullHistoryMemory
+1,What am I called?,paraphrase,Yue,1,504,0.010160000101677724,FullHistoryMemory
+1,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,504,0.010241000154564972,FullHistoryMemory
+1,Not my friend's role — what is my job?,distractor,backend engineer,1,504,0.010075999853143003,FullHistoryMemory
+1,"Not where I traveled, where do I live?",distractor,New York,1,504,0.010138000106962863,FullHistoryMemory
+2,What database do I like?,exact,PostgreSQL,1,479,0.00978600019152509,FullHistoryMemory
+2,Which programming language do I prefer?,exact,Python,1,479,0.012209000033180928,FullHistoryMemory
+2,Where do I live?,exact,New York,1,479,0.010599000006550341,FullHistoryMemory
+2,What is my job?,exact,backend engineer,1,479,0.010221999900750234,FullHistoryMemory
+2,What is my name?,exact,Yue,1,479,0.010315999816157273,FullHistoryMemory
+2,Which DB do I prefer?,paraphrase,PostgreSQL,1,479,0.010173999953622115,FullHistoryMemory
+2,What language do I usually use?,paraphrase,Python,1,479,0.010399999837318319,FullHistoryMemory
+2,What city am I based in?,paraphrase,New York,1,479,0.010038999789685477,FullHistoryMemory
+2,What do I do for work?,paraphrase,backend engineer,1,479,0.01022000014927471,FullHistoryMemory
+2,What am I called?,paraphrase,Yue,1,479,0.010066999948321609,FullHistoryMemory
+2,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,479,0.010368999937782064,FullHistoryMemory
+2,Not my friend's role — what is my job?,distractor,backend engineer,1,479,0.009997999995903228,FullHistoryMemory
+2,"Not where I traveled, where do I live?",distractor,New York,1,479,0.010249000069961767,FullHistoryMemory
+3,What database do I like?,exact,PostgreSQL,1,503,0.009595000165063539,FullHistoryMemory
+3,Which programming language do I prefer?,exact,Python,1,503,0.010893000080614001,FullHistoryMemory
+3,Where do I live?,exact,New York,1,503,0.010790000033011893,FullHistoryMemory
+3,What is my job?,exact,backend engineer,1,503,0.010490000022400636,FullHistoryMemory
+3,What is my name?,exact,Yue,1,503,0.010675999874365516,FullHistoryMemory
+3,Which DB do I prefer?,paraphrase,PostgreSQL,1,503,0.010496999948372832,FullHistoryMemory
+3,What language do I usually use?,paraphrase,Python,1,503,0.010405000011814991,FullHistoryMemory
+3,What city am I based in?,paraphrase,New York,1,503,0.010318000022380147,FullHistoryMemory
+3,What do I do for work?,paraphrase,backend engineer,1,503,0.010286999895470217,FullHistoryMemory
+3,What am I called?,paraphrase,Yue,1,503,0.01028099995892262,FullHistoryMemory
+3,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,503,0.01045299995894311,FullHistoryMemory
+3,Not my friend's role — what is my job?,distractor,backend engineer,1,503,0.010196999937761575,FullHistoryMemory
+3,"Not where I traveled, where do I live?",distractor,New York,1,503,0.010610000117594609,FullHistoryMemory
+4,What database do I like?,exact,PostgreSQL,1,488,0.009606000048734131,FullHistoryMemory
+4,Which programming language do I prefer?,exact,Python,1,488,0.011094000001321547,FullHistoryMemory
+4,Where do I live?,exact,New York,1,488,0.010763000091174035,FullHistoryMemory
+4,What is my job?,exact,backend engineer,1,488,0.010612000096443808,FullHistoryMemory
+4,What is my name?,exact,Yue,1,488,0.010503999874345027,FullHistoryMemory
+4,Which DB do I prefer?,paraphrase,PostgreSQL,1,488,0.010423000048831454,FullHistoryMemory
+4,What language do I usually use?,paraphrase,Python,1,488,0.01033700004882121,FullHistoryMemory
+4,What city am I based in?,paraphrase,New York,1,488,0.010303999943062081,FullHistoryMemory
+4,What do I do for work?,paraphrase,backend engineer,1,488,0.010634000091158669,FullHistoryMemory
+4,What am I called?,paraphrase,Yue,1,488,0.010197999927186174,FullHistoryMemory
+4,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,488,0.010425000027680653,FullHistoryMemory
+4,Not my friend's role — what is my job?,distractor,backend engineer,1,488,0.010191000001213979,FullHistoryMemory
+4,"Not where I traveled, where do I live?",distractor,New York,1,488,0.010288000112268492,FullHistoryMemory
+5,What database do I like?,exact,PostgreSQL,1,489,0.01568699985909916,FullHistoryMemory
+5,Which programming language do I prefer?,exact,Python,1,489,0.013897999906475889,FullHistoryMemory
+5,Where do I live?,exact,New York,1,489,0.01137699996434094,FullHistoryMemory
+5,What is my job?,exact,backend engineer,1,489,0.010726000027716509,FullHistoryMemory
+5,What is my name?,exact,Yue,1,489,0.010612000096443808,FullHistoryMemory
+5,Which DB do I prefer?,paraphrase,PostgreSQL,1,489,0.01018900002236478,FullHistoryMemory
+5,What language do I usually use?,paraphrase,Python,1,489,0.01048500007527764,FullHistoryMemory
+5,What city am I based in?,paraphrase,New York,1,489,0.010181000106967986,FullHistoryMemory
+5,What do I do for work?,paraphrase,backend engineer,1,489,0.010445000043546315,FullHistoryMemory
+5,What am I called?,paraphrase,Yue,1,489,0.010059999794975738,FullHistoryMemory
+5,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,489,0.010634000091158669,FullHistoryMemory
+5,Not my friend's role — what is my job?,distractor,backend engineer,1,489,0.01026600011755363,FullHistoryMemory
+5,"Not where I traveled, where do I live?",distractor,New York,1,489,0.01040699999066419,FullHistoryMemory
+6,What database do I like?,exact,PostgreSQL,1,504,0.009735000048749498,FullHistoryMemory
+6,Which programming language do I prefer?,exact,Python,1,504,0.010789000043587293,FullHistoryMemory
+6,Where do I live?,exact,New York,1,504,0.010581999958958477,FullHistoryMemory
+6,What is my job?,exact,backend engineer,1,504,0.010432999943077448,FullHistoryMemory
+6,What is my name?,exact,Yue,1,504,0.01030499993248668,FullHistoryMemory
+6,Which DB do I prefer?,paraphrase,PostgreSQL,1,504,0.010083000006488874,FullHistoryMemory
+6,What language do I usually use?,paraphrase,Python,1,504,0.010198999916610774,FullHistoryMemory
+6,What city am I based in?,paraphrase,New York,1,504,0.010093000128108542,FullHistoryMemory
+6,What do I do for work?,paraphrase,backend engineer,1,504,0.010112000154549605,FullHistoryMemory
+6,What am I called?,paraphrase,Yue,1,504,0.009937999948306242,FullHistoryMemory
+6,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,504,0.010364999980083667,FullHistoryMemory
+6,Not my friend's role — what is my job?,distractor,backend engineer,1,504,0.009989000091081834,FullHistoryMemory
+6,"Not where I traveled, where do I live?",distractor,New York,1,504,0.010320000001229346,FullHistoryMemory
+7,What database do I like?,exact,PostgreSQL,1,510,0.009490000138612231,FullHistoryMemory
+7,Which programming language do I prefer?,exact,Python,1,510,0.010798999937833287,FullHistoryMemory
+7,Where do I live?,exact,New York,1,510,0.01045299995894311,FullHistoryMemory
+7,What is my job?,exact,backend engineer,1,510,0.01029000009111769,FullHistoryMemory
+7,What is my name?,exact,Yue,1,510,0.01028199994834722,FullHistoryMemory
+7,Which DB do I prefer?,paraphrase,PostgreSQL,1,510,0.010007999890149222,FullHistoryMemory
+7,What language do I usually use?,paraphrase,Python,1,510,0.010173999953622115,FullHistoryMemory
+7,What city am I based in?,paraphrase,New York,1,510,0.01002800013338856,FullHistoryMemory
+7,What do I do for work?,paraphrase,backend engineer,1,510,0.010129999964192393,FullHistoryMemory
+7,What am I called?,paraphrase,Yue,1,510,0.009985000133383437,FullHistoryMemory
+7,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,510,0.010053000096377218,FullHistoryMemory
+7,Not my friend's role — what is my job?,distractor,backend engineer,1,510,0.009993000048780232,FullHistoryMemory
+7,"Not where I traveled, where do I live?",distractor,New York,1,510,0.01011199992717593,FullHistoryMemory
+8,What database do I like?,exact,PostgreSQL,1,489,0.02304600002389634,FullHistoryMemory
+8,Which programming language do I prefer?,exact,Python,1,489,0.01474099985898647,FullHistoryMemory
+8,Where do I live?,exact,New York,1,489,0.011913999969692668,FullHistoryMemory
+8,What is my job?,exact,backend engineer,1,489,0.011345000075380085,FullHistoryMemory
+8,What is my name?,exact,Yue,1,489,0.011516999848026899,FullHistoryMemory
+8,Which DB do I prefer?,paraphrase,PostgreSQL,1,489,0.010541999927227153,FullHistoryMemory
+8,What language do I usually use?,paraphrase,Python,1,489,0.01093299988497165,FullHistoryMemory
+8,What city am I based in?,paraphrase,New York,1,489,0.016404999996666447,FullHistoryMemory
+8,What do I do for work?,paraphrase,backend engineer,1,489,0.011994000033155316,FullHistoryMemory
+8,What am I called?,paraphrase,Yue,1,489,0.011262000043643638,FullHistoryMemory
+8,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,489,0.011194000080649857,FullHistoryMemory
+8,Not my friend's role — what is my job?,distractor,backend engineer,1,489,0.010408999969513388,FullHistoryMemory
+8,"Not where I traveled, where do I live?",distractor,New York,1,489,0.011239000059504178,FullHistoryMemory
+9,What database do I like?,exact,PostgreSQL,1,524,0.01123700008065498,FullHistoryMemory
+9,Which programming language do I prefer?,exact,Python,1,524,0.012062999985573697,FullHistoryMemory
+9,Where do I live?,exact,New York,1,524,0.011099999937869143,FullHistoryMemory
+9,What is my job?,exact,backend engineer,1,524,0.03472899993539613,FullHistoryMemory
+9,What is my name?,exact,Yue,1,524,0.01305199998569151,FullHistoryMemory
+9,Which DB do I prefer?,paraphrase,PostgreSQL,1,524,0.011281999832135625,FullHistoryMemory
+9,What language do I usually use?,paraphrase,Python,1,524,0.011210999900868046,FullHistoryMemory
+9,What city am I based in?,paraphrase,New York,1,524,0.013874000160285505,FullHistoryMemory
+9,What do I do for work?,paraphrase,backend engineer,1,524,0.01072500003829191,FullHistoryMemory
+9,What am I called?,paraphrase,Yue,1,524,0.015588999985993723,FullHistoryMemory
+9,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,524,0.016955000091911643,FullHistoryMemory
+9,Not my friend's role — what is my job?,distractor,backend engineer,1,524,0.010606000159896212,FullHistoryMemory
+9,"Not where I traveled, where do I live?",distractor,New York,1,524,0.010837999980140012,FullHistoryMemory
+10,What database do I like?,exact,PostgreSQL,1,496,0.01043099996422825,FullHistoryMemory
+10,Which programming language do I prefer?,exact,Python,1,496,0.011349000033078482,FullHistoryMemory
+10,Where do I live?,exact,New York,1,496,0.010624999958963599,FullHistoryMemory
+10,What is my job?,exact,backend engineer,1,496,0.01047599994308257,FullHistoryMemory
+10,What is my name?,exact,Yue,1,496,0.010574000043561682,FullHistoryMemory
+10,Which DB do I prefer?,paraphrase,PostgreSQL,1,496,0.010661000032996526,FullHistoryMemory
+10,What language do I usually use?,paraphrase,Python,1,496,0.010256999985358561,FullHistoryMemory
+10,What city am I based in?,paraphrase,New York,1,496,0.010200000133409048,FullHistoryMemory
+10,What do I do for work?,paraphrase,backend engineer,1,496,0.010610000117594609,FullHistoryMemory
+10,What am I called?,paraphrase,Yue,1,496,0.010443000064697117,FullHistoryMemory
+10,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,496,0.010265999890179955,FullHistoryMemory
+10,Not my friend's role — what is my job?,distractor,backend engineer,1,496,0.010506999842618825,FullHistoryMemory
+10,"Not where I traveled, where do I live?",distractor,New York,1,496,0.010343999974793405,FullHistoryMemory
+11,What database do I like?,exact,PostgreSQL,1,509,0.010102000032929936,FullHistoryMemory
+11,Which programming language do I prefer?,exact,Python,1,509,0.011584000048969756,FullHistoryMemory
+11,Where do I live?,exact,New York,1,509,0.010973999906127574,FullHistoryMemory
+11,What is my job?,exact,backend engineer,1,509,0.010347999932491803,FullHistoryMemory
+11,What is my name?,exact,Yue,1,509,0.01053000005413196,FullHistoryMemory
+11,Which DB do I prefer?,paraphrase,PostgreSQL,1,509,0.010136000128113665,FullHistoryMemory
+11,What language do I usually use?,paraphrase,Python,1,509,0.010975000122925849,FullHistoryMemory
+11,What city am I based in?,paraphrase,New York,1,509,0.010016000032919692,FullHistoryMemory
+11,What do I do for work?,paraphrase,backend engineer,1,509,0.010612999858494732,FullHistoryMemory
+11,What am I called?,paraphrase,Yue,1,509,0.009928000054060249,FullHistoryMemory
+11,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,509,0.015374999975392711,FullHistoryMemory
+11,Not my friend's role — what is my job?,distractor,backend engineer,1,509,0.010342999985368806,FullHistoryMemory
+11,"Not where I traveled, where do I live?",distractor,New York,1,509,0.010317000032955548,FullHistoryMemory
+12,What database do I like?,exact,PostgreSQL,1,515,0.015712000049461494,FullHistoryMemory
+12,Which programming language do I prefer?,exact,Python,1,515,0.01704999999674328,FullHistoryMemory
+12,Where do I live?,exact,New York,1,515,0.01650799981689488,FullHistoryMemory
+12,What is my job?,exact,backend engineer,1,515,0.018642999975782004,FullHistoryMemory
+12,What is my name?,exact,Yue,1,515,0.014860999954180443,FullHistoryMemory
+12,Which DB do I prefer?,paraphrase,PostgreSQL,1,515,0.017502999980933964,FullHistoryMemory
+12,What language do I usually use?,paraphrase,Python,1,515,0.01758500002324581,FullHistoryMemory
+12,What city am I based in?,paraphrase,New York,1,515,0.015025000038804137,FullHistoryMemory
+12,What do I do for work?,paraphrase,backend engineer,1,515,0.015425999890794628,FullHistoryMemory
+12,What am I called?,paraphrase,Yue,1,515,0.01544599990666029,FullHistoryMemory
+12,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,515,0.018606999901749077,FullHistoryMemory
+12,Not my friend's role — what is my job?,distractor,backend engineer,1,515,0.018251000028612907,FullHistoryMemory
+12,"Not where I traveled, where do I live?",distractor,New York,1,515,0.01656900008129014,FullHistoryMemory
+13,What database do I like?,exact,PostgreSQL,1,500,0.018941000007544062,FullHistoryMemory
+13,Which programming language do I prefer?,exact,Python,1,500,0.019840000049953233,FullHistoryMemory
+13,Where do I live?,exact,New York,1,500,0.016388999938499182,FullHistoryMemory
+13,What is my job?,exact,backend engineer,1,500,0.015638000149920117,FullHistoryMemory
+13,What is my name?,exact,Yue,1,500,0.026838999929168494,FullHistoryMemory
+13,Which DB do I prefer?,paraphrase,PostgreSQL,1,500,0.015793999864399666,FullHistoryMemory
+13,What language do I usually use?,paraphrase,Python,1,500,0.046428000132436864,FullHistoryMemory
+13,What city am I based in?,paraphrase,New York,1,500,0.01717800000733405,FullHistoryMemory
+13,What do I do for work?,paraphrase,backend engineer,1,500,0.015998999970179284,FullHistoryMemory
+13,What am I called?,paraphrase,Yue,1,500,0.01712199991743546,FullHistoryMemory
+13,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,500,0.02203300005021447,FullHistoryMemory
+13,Not my friend's role — what is my job?,distractor,backend engineer,1,500,0.017114000002038665,FullHistoryMemory
+13,"Not where I traveled, where do I live?",distractor,New York,1,500,0.015278000091711874,FullHistoryMemory
+14,What database do I like?,exact,PostgreSQL,1,503,0.015211999880193616,FullHistoryMemory
+14,Which programming language do I prefer?,exact,Python,1,503,0.030243000082919025,FullHistoryMemory
+14,Where do I live?,exact,New York,1,503,0.01782799995453388,FullHistoryMemory
+14,What is my job?,exact,backend engineer,1,503,0.015325000049415394,FullHistoryMemory
+14,What is my name?,exact,Yue,1,503,0.016018999986044946,FullHistoryMemory
+14,Which DB do I prefer?,paraphrase,PostgreSQL,1,503,0.016555999991396675,FullHistoryMemory
+14,What language do I usually use?,paraphrase,Python,1,503,0.010581999958958477,FullHistoryMemory
+14,What city am I based in?,paraphrase,New York,1,503,0.016625999933239655,FullHistoryMemory
+14,What do I do for work?,paraphrase,backend engineer,1,503,0.010729999985414906,FullHistoryMemory
+14,What am I called?,paraphrase,Yue,1,503,0.010331000112273614,FullHistoryMemory
+14,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,503,0.010274000032950426,FullHistoryMemory
+14,Not my friend's role — what is my job?,distractor,backend engineer,1,503,0.01014200006466126,FullHistoryMemory
+14,"Not where I traveled, where do I live?",distractor,New York,1,503,0.00995000004877511,FullHistoryMemory
+15,What database do I like?,exact,PostgreSQL,1,512,0.009921999890138977,FullHistoryMemory
+15,Which programming language do I prefer?,exact,Python,1,512,0.011188000144102261,FullHistoryMemory
+15,Where do I live?,exact,New York,1,512,0.01055400002769602,FullHistoryMemory
+15,What is my job?,exact,backend engineer,1,512,0.01040600000123959,FullHistoryMemory
+15,What is my name?,exact,Yue,1,512,0.010317000032955548,FullHistoryMemory
+15,Which DB do I prefer?,paraphrase,PostgreSQL,1,512,0.010261000170430634,FullHistoryMemory
+15,What language do I usually use?,paraphrase,Python,1,512,0.010286000133419293,FullHistoryMemory
+15,What city am I based in?,paraphrase,New York,1,512,0.009899999895424116,FullHistoryMemory
+15,What do I do for work?,paraphrase,backend engineer,1,512,0.025869999944916344,FullHistoryMemory
+15,What am I called?,paraphrase,Yue,1,512,0.010279999969498022,FullHistoryMemory
+15,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,512,0.010255999995933962,FullHistoryMemory
+15,Not my friend's role — what is my job?,distractor,backend engineer,1,512,0.009970000064640772,FullHistoryMemory
+15,"Not where I traveled, where do I live?",distractor,New York,1,512,0.01017400018099579,FullHistoryMemory
+16,What database do I like?,exact,PostgreSQL,1,502,0.009476000059294165,FullHistoryMemory
+16,Which programming language do I prefer?,exact,Python,1,502,0.010795999969559489,FullHistoryMemory
+16,Where do I live?,exact,New York,1,502,0.010370999916631263,FullHistoryMemory
+16,What is my job?,exact,backend engineer,1,502,0.016125999991345452,FullHistoryMemory
+16,What is my name?,exact,Yue,1,502,0.0163209999755054,FullHistoryMemory
+16,Which DB do I prefer?,paraphrase,PostgreSQL,1,502,0.01702700001260382,FullHistoryMemory
+16,What language do I usually use?,paraphrase,Python,1,502,0.010248000080537167,FullHistoryMemory
+16,What city am I based in?,paraphrase,New York,1,502,0.010020999980042689,FullHistoryMemory
+16,What do I do for work?,paraphrase,backend engineer,1,502,0.012388999948598212,FullHistoryMemory
+16,What am I called?,paraphrase,Yue,1,502,0.009986000122808036,FullHistoryMemory
+16,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,502,0.010017000022344291,FullHistoryMemory
+16,Not my friend's role — what is my job?,distractor,backend engineer,1,502,0.010003999932450824,FullHistoryMemory
+16,"Not where I traveled, where do I live?",distractor,New York,1,502,0.009960999932445702,FullHistoryMemory
+17,What database do I like?,exact,PostgreSQL,1,518,0.016331999859175994,FullHistoryMemory
+17,Which programming language do I prefer?,exact,Python,1,518,0.01114300016524794,FullHistoryMemory
+17,Where do I live?,exact,New York,1,518,0.010671999916667119,FullHistoryMemory
+17,What is my job?,exact,backend engineer,1,518,0.010105999990628334,FullHistoryMemory
+17,What is my name?,exact,Yue,1,518,0.010231000032945303,FullHistoryMemory
+17,Which DB do I prefer?,paraphrase,PostgreSQL,1,518,0.01021200000650424,FullHistoryMemory
+17,What language do I usually use?,paraphrase,Python,1,518,0.01014200006466126,FullHistoryMemory
+17,What city am I based in?,paraphrase,New York,1,518,0.009798000064620283,FullHistoryMemory
+17,What do I do for work?,paraphrase,backend engineer,1,518,0.016534999986106413,FullHistoryMemory
+17,What am I called?,paraphrase,Yue,1,518,0.009976999990612967,FullHistoryMemory
+17,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,518,0.010043000202131225,FullHistoryMemory
+17,Not my friend's role — what is my job?,distractor,backend engineer,1,518,0.01696900017122971,FullHistoryMemory
+17,"Not where I traveled, where do I live?",distractor,New York,1,518,0.010084999985338072,FullHistoryMemory
+18,What database do I like?,exact,PostgreSQL,1,500,0.07267199998750584,FullHistoryMemory
+18,Which programming language do I prefer?,exact,Python,1,500,0.020284999891373445,FullHistoryMemory
+18,Where do I live?,exact,New York,1,500,0.018195999928138917,FullHistoryMemory
+18,What is my job?,exact,backend engineer,1,500,0.015076999943630653,FullHistoryMemory
+18,What is my name?,exact,Yue,1,500,0.010680000059437589,FullHistoryMemory
+18,Which DB do I prefer?,paraphrase,PostgreSQL,1,500,0.01078699983736442,FullHistoryMemory
+18,What language do I usually use?,paraphrase,Python,1,500,0.010989000202243915,FullHistoryMemory
+18,What city am I based in?,paraphrase,New York,1,500,0.010299999985363684,FullHistoryMemory
+18,What do I do for work?,paraphrase,backend engineer,1,500,0.010395000117568998,FullHistoryMemory
+18,What am I called?,paraphrase,Yue,1,500,0.010806000091179158,FullHistoryMemory
+18,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,500,0.01036000003296067,FullHistoryMemory
+18,Not my friend's role — what is my job?,distractor,backend engineer,1,500,0.011364000101821148,FullHistoryMemory
+18,"Not where I traveled, where do I live?",distractor,New York,1,500,0.010431999953652848,FullHistoryMemory
+19,What database do I like?,exact,PostgreSQL,1,518,0.01140700010182627,FullHistoryMemory
+19,Which programming language do I prefer?,exact,Python,1,518,0.01211400012834929,FullHistoryMemory
+19,Where do I live?,exact,New York,1,518,0.011012999948434299,FullHistoryMemory
+19,What is my job?,exact,backend engineer,1,518,0.010465000059411977,FullHistoryMemory
+19,What is my name?,exact,Yue,1,518,0.01047599994308257,FullHistoryMemory
+19,Which DB do I prefer?,paraphrase,PostgreSQL,1,518,0.010288000112268492,FullHistoryMemory
+19,What language do I usually use?,paraphrase,Python,1,518,0.01054000017575163,FullHistoryMemory
+19,What city am I based in?,paraphrase,New York,1,518,0.010332000101698213,FullHistoryMemory
+19,What do I do for work?,paraphrase,backend engineer,1,518,0.013836000107403379,FullHistoryMemory
+19,What am I called?,paraphrase,Yue,1,518,0.016165000033652177,FullHistoryMemory
+19,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,518,0.011105000112365815,FullHistoryMemory
+19,Not my friend's role — what is my job?,distractor,backend engineer,1,518,0.010234000001219101,FullHistoryMemory
+19,"Not where I traveled, where do I live?",distractor,New York,1,518,0.010206999832007568,FullHistoryMemory
+0,What database do I like?,exact,PostgreSQL,1,27,4.944072999933269,RetrievalMemory
+0,Which programming language do I prefer?,exact,Python,1,25,3.321722000009686,RetrievalMemory
+0,Where do I live?,exact,New York,1,27,3.585286000088672,RetrievalMemory
+0,What is my job?,exact,backend engineer,0,28,3.1487419998939004,RetrievalMemory
+0,What is my name?,exact,Yue,1,28,3.055470000163041,RetrievalMemory
+0,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,3.1800169999769423,RetrievalMemory
+0,What language do I usually use?,paraphrase,Python,0,28,2.680263999991439,RetrievalMemory
+0,What city am I based in?,paraphrase,New York,0,35,3.057685999920068,RetrievalMemory
+0,What do I do for work?,paraphrase,backend engineer,1,51,2.6439829998707864,RetrievalMemory
+0,What am I called?,paraphrase,Yue,0,28,2.4748900000304275,RetrievalMemory
+0,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,30,2.4666789997809246,RetrievalMemory
+0,Not my friend's role — what is my job?,distractor,backend engineer,0,28,2.4284110002099624,RetrievalMemory
+0,"Not where I traveled, where do I live?",distractor,New York,1,31,2.5367630000801,RetrievalMemory
+1,What database do I like?,exact,PostgreSQL,1,25,2.461453000023539,RetrievalMemory
+1,Which programming language do I prefer?,exact,Python,1,23,2.4230120000083843,RetrievalMemory
+1,Where do I live?,exact,New York,1,25,2.3762610001085704,RetrievalMemory
+1,What is my job?,exact,backend engineer,0,28,2.4496450000697223,RetrievalMemory
+1,What is my name?,exact,Yue,1,28,2.357934999963618,RetrievalMemory
+1,Which DB do I prefer?,paraphrase,PostgreSQL,0,23,2.349177000041891,RetrievalMemory
+1,What language do I usually use?,paraphrase,Python,0,25,2.511227000013605,RetrievalMemory
+1,What city am I based in?,paraphrase,New York,1,38,2.3581380000905483,RetrievalMemory
+1,What do I do for work?,paraphrase,backend engineer,1,43,2.409380000017336,RetrievalMemory
+1,What am I called?,paraphrase,Yue,0,25,2.3348259999238508,RetrievalMemory
+1,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,28,3.2844249999470776,RetrievalMemory
+1,Not my friend's role — what is my job?,distractor,backend engineer,0,32,3.7909590000708704,RetrievalMemory
+1,"Not where I traveled, where do I live?",distractor,New York,1,28,3.8419590000557946,RetrievalMemory
+2,What database do I like?,exact,PostgreSQL,1,24,3.7461839999650692,RetrievalMemory
+2,Which programming language do I prefer?,exact,Python,1,22,3.820556999926339,RetrievalMemory
+2,Where do I live?,exact,New York,1,24,4.66642099991077,RetrievalMemory
+2,What is my job?,exact,backend engineer,0,31,3.9607439998690097,RetrievalMemory
+2,What is my name?,exact,Yue,1,31,4.0392000000792905,RetrievalMemory
+2,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,3.8951050000832765,RetrievalMemory
+2,What language do I usually use?,paraphrase,Python,0,24,3.207697000107146,RetrievalMemory
+2,What city am I based in?,paraphrase,New York,1,35,2.4978890000966203,RetrievalMemory
+2,What do I do for work?,paraphrase,backend engineer,1,33,2.5251030001527397,RetrievalMemory
+2,What am I called?,paraphrase,Yue,0,24,2.6974410000093485,RetrievalMemory
+2,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,31,2.6299579999431444,RetrievalMemory
+2,Not my friend's role — what is my job?,distractor,backend engineer,0,31,2.473874000088472,RetrievalMemory
+2,"Not where I traveled, where do I live?",distractor,New York,1,27,2.3872840001786244,RetrievalMemory
+3,What database do I like?,exact,PostgreSQL,1,24,2.56366300004629,RetrievalMemory
+3,Which programming language do I prefer?,exact,Python,1,22,2.487872000074276,RetrievalMemory
+3,Where do I live?,exact,New York,1,24,2.4530840000807075,RetrievalMemory
+3,What is my job?,exact,backend engineer,0,34,2.562003000093682,RetrievalMemory
+3,What is my name?,exact,Yue,1,34,2.381349999950544,RetrievalMemory
+3,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,2.347204999978203,RetrievalMemory
+3,What language do I usually use?,paraphrase,Python,0,26,2.5843329999588605,RetrievalMemory
+3,What city am I based in?,paraphrase,New York,1,33,3.0813519999810524,RetrievalMemory
+3,What do I do for work?,paraphrase,backend engineer,1,47,2.6671949999581557,RetrievalMemory
+3,What am I called?,paraphrase,Yue,0,26,2.662332999989303,RetrievalMemory
+3,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.8901950001909427,RetrievalMemory
+3,Not my friend's role — what is my job?,distractor,backend engineer,0,37,4.029725000009421,RetrievalMemory
+3,"Not where I traveled, where do I live?",distractor,New York,1,27,2.9490399999758665,RetrievalMemory
+4,What database do I like?,exact,PostgreSQL,1,25,3.372268000020995,RetrievalMemory
+4,Which programming language do I prefer?,exact,Python,1,23,2.959833999966577,RetrievalMemory
+4,Where do I live?,exact,New York,1,25,2.5684009999622504,RetrievalMemory
+4,What is my job?,exact,backend engineer,0,26,2.4760189999142312,RetrievalMemory
+4,What is my name?,exact,Yue,1,26,2.379393999945023,RetrievalMemory
+4,Which DB do I prefer?,paraphrase,PostgreSQL,0,23,2.373001999785629,RetrievalMemory
+4,What language do I usually use?,paraphrase,Python,0,25,2.323316000001796,RetrievalMemory
+4,What city am I based in?,paraphrase,New York,0,35,2.3238900000706053,RetrievalMemory
+4,What do I do for work?,paraphrase,backend engineer,1,38,2.287908999960564,RetrievalMemory
+4,What am I called?,paraphrase,Yue,0,25,2.352774999963003,RetrievalMemory
+4,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.3469149998618377,RetrievalMemory
+4,Not my friend's role — what is my job?,distractor,backend engineer,0,32,2.6749589999326417,RetrievalMemory
+4,"Not where I traveled, where do I live?",distractor,New York,1,33,2.392712000073516,RetrievalMemory
+5,What database do I like?,exact,PostgreSQL,1,27,2.328436999960104,RetrievalMemory
+5,Which programming language do I prefer?,exact,Python,1,25,2.450976000091032,RetrievalMemory
+5,Where do I live?,exact,New York,1,27,2.49094899982083,RetrievalMemory
+5,What is my job?,exact,backend engineer,0,26,2.3893520001365687,RetrievalMemory
+5,What is my name?,exact,Yue,1,26,2.3959889999787265,RetrievalMemory
+5,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,3.527678999944328,RetrievalMemory
+5,What language do I usually use?,paraphrase,Python,0,27,3.7572690000615694,RetrievalMemory
+5,What city am I based in?,paraphrase,New York,1,42,2.481587000147556,RetrievalMemory
+5,What do I do for work?,paraphrase,backend engineer,1,33,2.6866170001085266,RetrievalMemory
+5,What am I called?,paraphrase,Yue,0,27,2.52779999982522,RetrievalMemory
+5,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.4418499999683263,RetrievalMemory
+5,Not my friend's role — what is my job?,distractor,backend engineer,0,32,2.4916009999742528,RetrievalMemory
+5,"Not where I traveled, where do I live?",distractor,New York,1,30,2.446031000090443,RetrievalMemory
+6,What database do I like?,exact,PostgreSQL,1,23,2.449465999916356,RetrievalMemory
+6,Which programming language do I prefer?,exact,Python,1,21,2.4042749998898216,RetrievalMemory
+6,Where do I live?,exact,New York,1,23,2.4522660000911856,RetrievalMemory
+6,What is my job?,exact,backend engineer,0,30,2.45319800001198,RetrievalMemory
+6,What is my name?,exact,Yue,1,30,2.4568030000864383,RetrievalMemory
+6,Which DB do I prefer?,paraphrase,PostgreSQL,0,21,2.4201539999921806,RetrievalMemory
+6,What language do I usually use?,paraphrase,Python,0,25,2.402623999842035,RetrievalMemory
+6,What city am I based in?,paraphrase,New York,0,35,2.4384740002005856,RetrievalMemory
+6,What do I do for work?,paraphrase,backend engineer,1,47,2.7276110001821507,RetrievalMemory
+6,What am I called?,paraphrase,Yue,0,25,2.9129879999345576,RetrievalMemory
+6,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,30,2.5150190001568262,RetrievalMemory
+6,Not my friend's role — what is my job?,distractor,backend engineer,0,31,2.4544890000015585,RetrievalMemory
+6,"Not where I traveled, where do I live?",distractor,New York,1,26,2.417185000012978,RetrievalMemory
+7,What database do I like?,exact,PostgreSQL,1,24,2.4280170000565704,RetrievalMemory
+7,Which programming language do I prefer?,exact,Python,1,22,2.3321080000187067,RetrievalMemory
+7,Where do I live?,exact,New York,1,24,2.362155000128041,RetrievalMemory
+7,What is my job?,exact,backend engineer,0,38,2.4478310001541104,RetrievalMemory
+7,What is my name?,exact,Yue,1,38,2.3785129999396304,RetrievalMemory
+7,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,2.3166959999798564,RetrievalMemory
+7,What language do I usually use?,paraphrase,Python,0,29,2.347615999951813,RetrievalMemory
+7,What city am I based in?,paraphrase,New York,1,32,2.34204100001989,RetrievalMemory
+7,What do I do for work?,paraphrase,backend engineer,1,45,2.360551000037958,RetrievalMemory
+7,What am I called?,paraphrase,Yue,0,29,2.328470999827914,RetrievalMemory
+7,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,30,2.317663999974684,RetrievalMemory
+7,Not my friend's role — what is my job?,distractor,backend engineer,0,34,2.363877999869146,RetrievalMemory
+7,"Not where I traveled, where do I live?",distractor,New York,1,28,2.412328999980673,RetrievalMemory
+8,What database do I like?,exact,PostgreSQL,1,25,2.999796000040078,RetrievalMemory
+8,Which programming language do I prefer?,exact,Python,1,23,2.4454450001485384,RetrievalMemory
+8,Where do I live?,exact,New York,1,25,2.547485999912169,RetrievalMemory
+8,What is my job?,exact,backend engineer,0,26,2.4345909998828574,RetrievalMemory
+8,What is my name?,exact,Yue,1,26,2.4087860001600347,RetrievalMemory
+8,Which DB do I prefer?,paraphrase,PostgreSQL,0,23,2.3712970000815403,RetrievalMemory
+8,What language do I usually use?,paraphrase,Python,0,27,2.3979539998890687,RetrievalMemory
+8,What city am I based in?,paraphrase,New York,0,35,2.3858409999775176,RetrievalMemory
+8,What do I do for work?,paraphrase,backend engineer,1,33,2.4224940000294737,RetrievalMemory
+8,What am I called?,paraphrase,Yue,0,27,2.393546000121205,RetrievalMemory
+8,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,0,25,2.3785270000189485,RetrievalMemory
+8,Not my friend's role — what is my job?,distractor,backend engineer,0,35,2.400796000074479,RetrievalMemory
+8,"Not where I traveled, where do I live?",distractor,New York,1,35,2.3857910000515403,RetrievalMemory
+9,What database do I like?,exact,PostgreSQL,1,24,2.357711000058771,RetrievalMemory
+9,Which programming language do I prefer?,exact,Python,1,22,2.381351999929393,RetrievalMemory
+9,Where do I live?,exact,New York,1,24,2.5727929998993204,RetrievalMemory
+9,What is my job?,exact,backend engineer,0,26,2.697456000078091,RetrievalMemory
+9,What is my name?,exact,Yue,1,26,2.41067800016026,RetrievalMemory
+9,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,2.3978379999789468,RetrievalMemory
+9,What language do I usually use?,paraphrase,Python,0,29,2.403150999953141,RetrievalMemory
+9,What city am I based in?,paraphrase,New York,1,42,2.38917600017885,RetrievalMemory
+9,What do I do for work?,paraphrase,backend engineer,1,43,2.370191999943927,RetrievalMemory
+9,What am I called?,paraphrase,Yue,0,29,2.35659999998461,RetrievalMemory
+9,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.385397999887573,RetrievalMemory
+9,Not my friend's role — what is my job?,distractor,backend engineer,0,32,2.391600999999355,RetrievalMemory
+9,"Not where I traveled, where do I live?",distractor,New York,1,24,2.711784999974043,RetrievalMemory
+10,What database do I like?,exact,PostgreSQL,1,27,2.464837999923475,RetrievalMemory
+10,Which programming language do I prefer?,exact,Python,1,25,3.1288229999972827,RetrievalMemory
+10,Where do I live?,exact,New York,1,27,2.3836230000142677,RetrievalMemory
+10,What is my job?,exact,backend engineer,0,30,2.4245199999768374,RetrievalMemory
+10,What is my name?,exact,Yue,1,30,2.386107000120319,RetrievalMemory
+10,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,2.4321999999301624,RetrievalMemory
+10,What language do I usually use?,paraphrase,Python,0,26,2.408971000022575,RetrievalMemory
+10,What city am I based in?,paraphrase,New York,1,36,2.4719630000618054,RetrievalMemory
+10,What do I do for work?,paraphrase,backend engineer,1,40,2.381036000087988,RetrievalMemory
+10,What am I called?,paraphrase,Yue,0,26,2.399494999963281,RetrievalMemory
+10,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,28,2.357362000111607,RetrievalMemory
+10,Not my friend's role — what is my job?,distractor,backend engineer,0,35,2.32690999996521,RetrievalMemory
+10,"Not where I traveled, where do I live?",distractor,New York,1,33,2.349364999872705,RetrievalMemory
+11,What database do I like?,exact,PostgreSQL,1,24,2.4081569999907515,RetrievalMemory
+11,Which programming language do I prefer?,exact,Python,1,22,2.621798000063791,RetrievalMemory
+11,Where do I live?,exact,New York,1,24,2.4099940001178766,RetrievalMemory
+11,What is my job?,exact,backend engineer,0,26,2.4356609999358625,RetrievalMemory
+11,What is my name?,exact,Yue,1,26,2.6004759999977978,RetrievalMemory
+11,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,2.502606999996715,RetrievalMemory
+11,What language do I usually use?,paraphrase,Python,0,24,2.395617000047423,RetrievalMemory
+11,What city am I based in?,paraphrase,New York,1,34,2.38203099979728,RetrievalMemory
+11,What do I do for work?,paraphrase,backend engineer,1,51,3.092308999839588,RetrievalMemory
+11,What am I called?,paraphrase,Yue,0,24,3.6604030001399224,RetrievalMemory
+11,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,3.635890000168729,RetrievalMemory
+11,Not my friend's role — what is my job?,distractor,backend engineer,0,29,3.0441359999713313,RetrievalMemory
+11,"Not where I traveled, where do I live?",distractor,New York,1,27,2.4647329998970235,RetrievalMemory
+12,What database do I like?,exact,PostgreSQL,1,24,2.7366029999029706,RetrievalMemory
+12,Which programming language do I prefer?,exact,Python,1,22,2.6111170000149286,RetrievalMemory
+12,Where do I live?,exact,New York,1,24,2.511398000024201,RetrievalMemory
+12,What is my job?,exact,backend engineer,0,26,2.5038309997853503,RetrievalMemory
+12,What is my name?,exact,Yue,1,26,2.4194610000449757,RetrievalMemory
+12,Which DB do I prefer?,paraphrase,PostgreSQL,0,22,2.347536000115724,RetrievalMemory
+12,What language do I usually use?,paraphrase,Python,0,25,2.310618999899816,RetrievalMemory
+12,What city am I based in?,paraphrase,New York,1,40,2.3130380000111472,RetrievalMemory
+12,What do I do for work?,paraphrase,backend engineer,1,51,2.2676920000321843,RetrievalMemory
+12,What am I called?,paraphrase,Yue,0,25,2.280779000102484,RetrievalMemory
+12,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.3169119999693066,RetrievalMemory
+12,Not my friend's role — what is my job?,distractor,backend engineer,0,35,2.330686000050264,RetrievalMemory
+12,"Not where I traveled, where do I live?",distractor,New York,1,30,2.598382999849491,RetrievalMemory
+13,What database do I like?,exact,PostgreSQL,1,25,2.37904300001901,RetrievalMemory
+13,Which programming language do I prefer?,exact,Python,1,23,2.3682839998855343,RetrievalMemory
+13,Where do I live?,exact,New York,1,25,2.3101179999684973,RetrievalMemory
+13,What is my job?,exact,backend engineer,0,34,2.4610980001398275,RetrievalMemory
+13,What is my name?,exact,Yue,1,34,2.3600859999532986,RetrievalMemory
+13,Which DB do I prefer?,paraphrase,PostgreSQL,0,23,2.332420000129787,RetrievalMemory
+13,What language do I usually use?,paraphrase,Python,0,26,2.3535389998414757,RetrievalMemory
+13,What city am I based in?,paraphrase,New York,0,35,2.3661860000174784,RetrievalMemory
+13,What do I do for work?,paraphrase,backend engineer,1,42,2.3906209999040584,RetrievalMemory
+13,What am I called?,paraphrase,Yue,0,26,2.382659999966563,RetrievalMemory
+13,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,33,2.4141510000390554,RetrievalMemory
+13,Not my friend's role — what is my job?,distractor,backend engineer,0,34,2.35503199996856,RetrievalMemory
+13,"Not where I traveled, where do I live?",distractor,New York,1,28,2.453414999990855,RetrievalMemory
+14,What database do I like?,exact,PostgreSQL,1,23,2.4017209998419276,RetrievalMemory
+14,Which programming language do I prefer?,exact,Python,1,21,2.7052170000843034,RetrievalMemory
+14,Where do I live?,exact,New York,1,23,2.9290529998888815,RetrievalMemory
+14,What is my job?,exact,backend engineer,0,26,3.115124000032665,RetrievalMemory
+14,What is my name?,exact,Yue,1,26,4.073892999940654,RetrievalMemory
+14,Which DB do I prefer?,paraphrase,PostgreSQL,0,21,4.221366999900056,RetrievalMemory
+14,What language do I usually use?,paraphrase,Python,0,23,4.35602800007473,RetrievalMemory
+14,What city am I based in?,paraphrase,New York,0,35,4.356597999958467,RetrievalMemory
+14,What do I do for work?,paraphrase,backend engineer,1,51,4.1613239998241625,RetrievalMemory
+14,What am I called?,paraphrase,Yue,0,23,3.931045000172162,RetrievalMemory
+14,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,4.216936000148053,RetrievalMemory
+14,Not my friend's role — what is my job?,distractor,backend engineer,0,32,4.149324000081833,RetrievalMemory
+14,"Not where I traveled, where do I live?",distractor,New York,1,31,4.041055000016058,RetrievalMemory
+15,What database do I like?,exact,PostgreSQL,1,27,4.051946999879874,RetrievalMemory
+15,Which programming language do I prefer?,exact,Python,1,25,3.937205000056565,RetrievalMemory
+15,Where do I live?,exact,New York,1,27,4.126639999867621,RetrievalMemory
+15,What is my job?,exact,backend engineer,0,28,4.07519800000955,RetrievalMemory
+15,What is my name?,exact,Yue,1,28,4.00003699996887,RetrievalMemory
+15,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,4.035701000020708,RetrievalMemory
+15,What language do I usually use?,paraphrase,Python,0,30,3.810820000126114,RetrievalMemory
+15,What city am I based in?,paraphrase,New York,1,36,3.977995000013834,RetrievalMemory
+15,What do I do for work?,paraphrase,backend engineer,1,43,3.9623679999749584,RetrievalMemory
+15,What am I called?,paraphrase,Yue,0,30,3.9202620000651223,RetrievalMemory
+15,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,28,4.202470000109315,RetrievalMemory
+15,Not my friend's role — what is my job?,distractor,backend engineer,0,29,3.839079000044876,RetrievalMemory
+15,"Not where I traveled, where do I live?",distractor,New York,1,33,4.038523999952304,RetrievalMemory
+16,What database do I like?,exact,PostgreSQL,1,23,3.952675000164163,RetrievalMemory
+16,Which programming language do I prefer?,exact,Python,1,21,3.928789999918081,RetrievalMemory
+16,Where do I live?,exact,New York,1,23,3.8492310000037833,RetrievalMemory
+16,What is my job?,exact,backend engineer,0,26,4.742069000030824,RetrievalMemory
+16,What is my name?,exact,Yue,1,26,4.061570999965625,RetrievalMemory
+16,Which DB do I prefer?,paraphrase,PostgreSQL,0,21,3.9369589999296295,RetrievalMemory
+16,What language do I usually use?,paraphrase,Python,0,23,3.9202689999910945,RetrievalMemory
+16,What city am I based in?,paraphrase,New York,0,35,3.9622399999643676,RetrievalMemory
+16,What do I do for work?,paraphrase,backend engineer,1,43,3.5137639999902603,RetrievalMemory
+16,What am I called?,paraphrase,Yue,0,23,2.5309229999948,RetrievalMemory
+16,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,26,2.4780629998986115,RetrievalMemory
+16,Not my friend's role — what is my job?,distractor,backend engineer,0,29,2.409159000080763,RetrievalMemory
+16,"Not where I traveled, where do I live?",distractor,New York,1,26,2.362692999895444,RetrievalMemory
+17,What database do I like?,exact,PostgreSQL,1,27,2.330952999955116,RetrievalMemory
+17,Which programming language do I prefer?,exact,Python,1,25,2.372739000065849,RetrievalMemory
+17,Where do I live?,exact,New York,1,27,2.445992999810187,RetrievalMemory
+17,What is my job?,exact,backend engineer,0,38,2.331558999912886,RetrievalMemory
+17,What is my name?,exact,Yue,1,38,2.308901000105834,RetrievalMemory
+17,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,2.3241930000494904,RetrievalMemory
+17,What language do I usually use?,paraphrase,Python,0,28,2.408360999879733,RetrievalMemory
+17,What city am I based in?,paraphrase,New York,0,35,2.2917270000561984,RetrievalMemory
+17,What do I do for work?,paraphrase,backend engineer,1,45,2.3603990000538033,RetrievalMemory
+17,What am I called?,paraphrase,Yue,0,28,2.385635000109687,RetrievalMemory
+17,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,30,2.4076259999219474,RetrievalMemory
+17,Not my friend's role — what is my job?,distractor,backend engineer,0,34,2.3277410000446253,RetrievalMemory
+17,"Not where I traveled, where do I live?",distractor,New York,1,34,2.296089000083157,RetrievalMemory
+18,What database do I like?,exact,PostgreSQL,1,26,2.315918000022066,RetrievalMemory
+18,Which programming language do I prefer?,exact,Python,1,24,2.331048999849372,RetrievalMemory
+18,Where do I live?,exact,New York,1,26,2.3503929999151296,RetrievalMemory
+18,What is my job?,exact,backend engineer,0,35,2.4210829999447014,RetrievalMemory
+18,What is my name?,exact,Yue,1,35,2.287473000023965,RetrievalMemory
+18,Which DB do I prefer?,paraphrase,PostgreSQL,0,24,2.2846869999284536,RetrievalMemory
+18,What language do I usually use?,paraphrase,Python,0,28,2.2885280000082275,RetrievalMemory
+18,What city am I based in?,paraphrase,New York,1,38,3.3385959998213366,RetrievalMemory
+18,What do I do for work?,paraphrase,backend engineer,1,41,2.5075389999074105,RetrievalMemory
+18,What am I called?,paraphrase,Yue,0,28,2.409467000006771,RetrievalMemory
+18,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,32,2.393793999999616,RetrievalMemory
+18,Not my friend's role — what is my job?,distractor,backend engineer,0,35,2.3686919998908706,RetrievalMemory
+18,"Not where I traveled, where do I live?",distractor,New York,1,28,2.331659999981639,RetrievalMemory
+19,What database do I like?,exact,PostgreSQL,1,27,2.3553479998099647,RetrievalMemory
+19,Which programming language do I prefer?,exact,Python,1,25,2.407383999980084,RetrievalMemory
+19,Where do I live?,exact,New York,1,27,2.302265000025727,RetrievalMemory
+19,What is my job?,exact,backend engineer,0,34,2.279086000044117,RetrievalMemory
+19,What is my name?,exact,Yue,1,34,2.3427870000887197,RetrievalMemory
+19,Which DB do I prefer?,paraphrase,PostgreSQL,0,25,2.3320669999975507,RetrievalMemory
+19,What language do I usually use?,paraphrase,Python,0,28,2.279295999869646,RetrievalMemory
+19,What city am I based in?,paraphrase,New York,1,36,2.3421649998454086,RetrievalMemory
+19,What do I do for work?,paraphrase,backend engineer,1,51,2.2956739999244746,RetrievalMemory
+19,What am I called?,paraphrase,Yue,0,28,2.292937999982314,RetrievalMemory
+19,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,28,2.3111299999527546,RetrievalMemory
+19,Not my friend's role — what is my job?,distractor,backend engineer,0,32,2.3106580001694965,RetrievalMemory
+19,"Not where I traveled, where do I live?",distractor,New York,1,28,2.3437429999830783,RetrievalMemory
+0,What database do I like?,exact,PostgreSQL,1,12,0.02701699986573658,StructuredMemory
+0,Which programming language do I prefer?,exact,Python,1,12,0.01210400000672962,StructuredMemory
+0,Where do I live?,exact,New York,1,12,0.00928099984776054,StructuredMemory
+0,What is my job?,exact,backend engineer,1,12,0.008203999868783285,StructuredMemory
+0,What is my name?,exact,Yue,1,12,0.007878000133132446,StructuredMemory
+0,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.008400000069741509,StructuredMemory
+0,What language do I usually use?,paraphrase,Python,1,12,0.007051000011415454,StructuredMemory
+0,What city am I based in?,paraphrase,New York,1,12,0.0070759999744041124,StructuredMemory
+0,What do I do for work?,paraphrase,backend engineer,1,12,0.007587000027342583,StructuredMemory
+0,What am I called?,paraphrase,Yue,1,12,0.007312999969144585,StructuredMemory
+0,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.008644999979878776,StructuredMemory
+0,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.00981599987426307,StructuredMemory
+0,"Not where I traveled, where do I live?",distractor,New York,1,12,0.007215000096039148,StructuredMemory
+1,What database do I like?,exact,PostgreSQL,1,12,0.01904300006572157,StructuredMemory
+1,Which programming language do I prefer?,exact,Python,1,12,0.009304000059273676,StructuredMemory
+1,Where do I live?,exact,New York,1,12,0.007417999995595892,StructuredMemory
+1,What is my job?,exact,backend engineer,1,12,0.007061000133035122,StructuredMemory
+1,What is my name?,exact,Yue,1,12,0.0069919999532430666,StructuredMemory
+1,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007535999884566991,StructuredMemory
+1,What language do I usually use?,paraphrase,Python,1,12,0.006603999963772367,StructuredMemory
+1,What city am I based in?,paraphrase,New York,1,12,0.006487000064225867,StructuredMemory
+1,What do I do for work?,paraphrase,backend engineer,1,12,0.006508000069516129,StructuredMemory
+1,What am I called?,paraphrase,Yue,1,12,0.011753000080716447,StructuredMemory
+1,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.008451999974568025,StructuredMemory
+1,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.009444999932384235,StructuredMemory
+1,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006701000074826879,StructuredMemory
+2,What database do I like?,exact,PostgreSQL,1,12,0.009570999964125804,StructuredMemory
+2,Which programming language do I prefer?,exact,Python,1,12,0.007266000011441065,StructuredMemory
+2,Where do I live?,exact,New York,1,12,0.006588999895029701,StructuredMemory
+2,What is my job?,exact,backend engineer,1,12,0.0064179998844338115,StructuredMemory
+2,What is my name?,exact,Yue,1,12,0.006705000032525277,StructuredMemory
+2,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.0072539999109721975,StructuredMemory
+2,What language do I usually use?,paraphrase,Python,1,12,0.006318000032479176,StructuredMemory
+2,What city am I based in?,paraphrase,New York,1,12,0.013719999969907803,StructuredMemory
+2,What do I do for work?,paraphrase,backend engineer,1,12,0.006452999969042139,StructuredMemory
+2,What am I called?,paraphrase,Yue,1,12,0.006880999990244163,StructuredMemory
+2,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007711000080234953,StructuredMemory
+2,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007744999948045006,StructuredMemory
+2,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006708999990223674,StructuredMemory
+3,What database do I like?,exact,PostgreSQL,1,12,0.008710999964023358,StructuredMemory
+3,Which programming language do I prefer?,exact,Python,1,12,0.007104000133040245,StructuredMemory
+3,Where do I live?,exact,New York,1,12,0.0065400001858506585,StructuredMemory
+3,What is my job?,exact,backend engineer,1,12,0.006158000132927555,StructuredMemory
+3,What is my name?,exact,Yue,1,12,0.006510999810416251,StructuredMemory
+3,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007046000064292457,StructuredMemory
+3,What language do I usually use?,paraphrase,Python,1,12,0.006277000011323253,StructuredMemory
+3,What city am I based in?,paraphrase,New York,1,12,0.00628099996902165,StructuredMemory
+3,What do I do for work?,paraphrase,backend engineer,1,12,0.01651499997024075,StructuredMemory
+3,What am I called?,paraphrase,Yue,1,12,0.006619000032515032,StructuredMemory
+3,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007873999948060373,StructuredMemory
+3,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.00776199999563687,StructuredMemory
+3,"Not where I traveled, where do I live?",distractor,New York,1,12,0.00664599997435289,StructuredMemory
+4,What database do I like?,exact,PostgreSQL,1,12,0.009020000106829684,StructuredMemory
+4,Which programming language do I prefer?,exact,Python,1,12,0.007523000022047199,StructuredMemory
+4,Where do I live?,exact,New York,1,12,0.0064539999584667385,StructuredMemory
+4,What is my job?,exact,backend engineer,1,12,0.006385000006048358,StructuredMemory
+4,What is my name?,exact,Yue,1,12,0.006129999974291422,StructuredMemory
+4,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.0069919999532430666,StructuredMemory
+4,What language do I usually use?,paraphrase,Python,1,12,0.006157999905553879,StructuredMemory
+4,What city am I based in?,paraphrase,New York,1,12,0.0059839999266841915,StructuredMemory
+4,What do I do for work?,paraphrase,backend engineer,1,12,0.005936999968980672,StructuredMemory
+4,What am I called?,paraphrase,Yue,1,12,0.006441000095946947,StructuredMemory
+4,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.0071409999691240955,StructuredMemory
+4,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007611999990331242,StructuredMemory
+4,"Not where I traveled, where do I live?",distractor,New York,1,12,0.0065550000272196485,StructuredMemory
+5,What database do I like?,exact,PostgreSQL,1,12,0.008932000127970241,StructuredMemory
+5,Which programming language do I prefer?,exact,Python,1,12,0.007053999979689252,StructuredMemory
+5,Where do I live?,exact,New York,1,12,0.00639699987914355,StructuredMemory
+5,What is my job?,exact,backend engineer,1,12,0.006262000169954263,StructuredMemory
+5,What is my name?,exact,Yue,1,12,0.006467000048360205,StructuredMemory
+5,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.00685399982103263,StructuredMemory
+5,What language do I usually use?,paraphrase,Python,1,12,0.006232999794519856,StructuredMemory
+5,What city am I based in?,paraphrase,New York,1,12,0.0063469999531662324,StructuredMemory
+5,What do I do for work?,paraphrase,backend engineer,1,12,0.006058000053599244,StructuredMemory
+5,What am I called?,paraphrase,Yue,1,12,0.006430999974327278,StructuredMemory
+5,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007380999932138366,StructuredMemory
+5,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0074089998634008225,StructuredMemory
+5,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006413999926735414,StructuredMemory
+6,What database do I like?,exact,PostgreSQL,1,12,0.008840999953463324,StructuredMemory
+6,Which programming language do I prefer?,exact,Python,1,12,0.0071380000008502975,StructuredMemory
+6,Where do I live?,exact,New York,1,12,0.006477999932030798,StructuredMemory
+6,What is my job?,exact,backend engineer,1,12,0.006195999958436005,StructuredMemory
+6,What is my name?,exact,Yue,1,12,0.006305999932010309,StructuredMemory
+6,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.00718100000085542,StructuredMemory
+6,What language do I usually use?,paraphrase,Python,1,12,0.0062510000589099946,StructuredMemory
+6,What city am I based in?,paraphrase,New York,1,12,0.006151999969006283,StructuredMemory
+6,What do I do for work?,paraphrase,backend engineer,1,12,0.006178999910844141,StructuredMemory
+6,What am I called?,paraphrase,Yue,1,12,0.0063410000166186364,StructuredMemory
+6,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007618999916303437,StructuredMemory
+6,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0075039999956061365,StructuredMemory
+6,"Not where I traveled, where do I live?",distractor,New York,1,12,0.00662200000078883,StructuredMemory
+7,What database do I like?,exact,PostgreSQL,1,12,0.01037599986375426,StructuredMemory
+7,Which programming language do I prefer?,exact,Python,1,12,0.007968000090841088,StructuredMemory
+7,Where do I live?,exact,New York,1,12,0.00642899999547808,StructuredMemory
+7,What is my job?,exact,backend engineer,1,12,0.006013999836795847,StructuredMemory
+7,What is my name?,exact,Yue,1,12,0.006378000080076163,StructuredMemory
+7,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007285000037882128,StructuredMemory
+7,What language do I usually use?,paraphrase,Python,1,12,0.0063590000536351,StructuredMemory
+7,What city am I based in?,paraphrase,New York,1,12,0.006141999847386614,StructuredMemory
+7,What do I do for work?,paraphrase,backend engineer,1,12,0.00615000021753076,StructuredMemory
+7,What am I called?,paraphrase,Yue,1,12,0.006528000085381791,StructuredMemory
+7,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007520000053773401,StructuredMemory
+7,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0075159998687013285,StructuredMemory
+7,"Not where I traveled, where do I live?",distractor,New York,1,12,0.0065430001541244565,StructuredMemory
+8,What database do I like?,exact,PostgreSQL,1,12,0.02426400010335783,StructuredMemory
+8,Which programming language do I prefer?,exact,Python,1,12,0.009312000202044146,StructuredMemory
+8,Where do I live?,exact,New York,1,12,0.007431000085489359,StructuredMemory
+8,What is my job?,exact,backend engineer,1,12,0.007221000032586744,StructuredMemory
+8,What is my name?,exact,Yue,1,12,0.007105999884515768,StructuredMemory
+8,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.0076379999427445,StructuredMemory
+8,What language do I usually use?,paraphrase,Python,1,12,0.006801999916206114,StructuredMemory
+8,What city am I based in?,paraphrase,New York,1,12,0.00690899992150662,StructuredMemory
+8,What do I do for work?,paraphrase,backend engineer,1,12,0.006527000095957192,StructuredMemory
+8,What am I called?,paraphrase,Yue,1,12,0.006666999979643151,StructuredMemory
+8,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.008382000032725045,StructuredMemory
+8,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.00866100003804604,StructuredMemory
+8,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006897000048411428,StructuredMemory
+9,What database do I like?,exact,PostgreSQL,1,12,0.00949100012803683,StructuredMemory
+9,Which programming language do I prefer?,exact,Python,1,12,0.007634999974470702,StructuredMemory
+9,Where do I live?,exact,New York,1,12,0.006571000085386913,StructuredMemory
+9,What is my job?,exact,backend engineer,1,12,0.006512000027214526,StructuredMemory
+9,What is my name?,exact,Yue,1,12,0.0064599998950143345,StructuredMemory
+9,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007347999826379237,StructuredMemory
+9,What language do I usually use?,paraphrase,Python,1,12,0.006440999868573272,StructuredMemory
+9,What city am I based in?,paraphrase,New York,1,12,0.006314000074780779,StructuredMemory
+9,What do I do for work?,paraphrase,backend engineer,1,12,0.006167000037748949,StructuredMemory
+9,What am I called?,paraphrase,Yue,1,12,0.006331000122372643,StructuredMemory
+9,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007674000016777427,StructuredMemory
+9,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007852999942770111,StructuredMemory
+9,"Not where I traveled, where do I live?",distractor,New York,1,12,0.00645199997961754,StructuredMemory
+10,What database do I like?,exact,PostgreSQL,1,12,0.009375999979965854,StructuredMemory
+10,Which programming language do I prefer?,exact,Python,1,12,0.0076410001383919735,StructuredMemory
+10,Where do I live?,exact,New York,1,12,0.006457999916165136,StructuredMemory
+10,What is my job?,exact,backend engineer,1,12,0.006170000006022747,StructuredMemory
+10,What is my name?,exact,Yue,1,12,0.006236999979591928,StructuredMemory
+10,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007101999926817371,StructuredMemory
+10,What language do I usually use?,paraphrase,Python,1,12,0.00616500005889975,StructuredMemory
+10,What city am I based in?,paraphrase,New York,1,12,0.006327000164674246,StructuredMemory
+10,What do I do for work?,paraphrase,backend engineer,1,12,0.006539000196426059,StructuredMemory
+10,What am I called?,paraphrase,Yue,1,12,0.0064119999478862155,StructuredMemory
+10,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007469000138371484,StructuredMemory
+10,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007994000043254346,StructuredMemory
+10,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006559999974342645,StructuredMemory
+11,What database do I like?,exact,PostgreSQL,1,12,0.008458000138489297,StructuredMemory
+11,Which programming language do I prefer?,exact,Python,1,12,0.00727299993741326,StructuredMemory
+11,Where do I live?,exact,New York,1,12,0.0064089999796124175,StructuredMemory
+11,What is my job?,exact,backend engineer,1,12,0.006375999873853289,StructuredMemory
+11,What is my name?,exact,Yue,1,12,0.0065189999531867215,StructuredMemory
+11,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007176999815783347,StructuredMemory
+11,What language do I usually use?,paraphrase,Python,1,12,0.006463000090661808,StructuredMemory
+11,What city am I based in?,paraphrase,New York,1,12,0.00649799994789646,StructuredMemory
+11,What do I do for work?,paraphrase,backend engineer,1,12,0.006052999879102572,StructuredMemory
+11,What am I called?,paraphrase,Yue,1,12,0.006330999894998968,StructuredMemory
+11,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007460000006176415,StructuredMemory
+11,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.00756800000090152,StructuredMemory
+11,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006399000085366424,StructuredMemory
+12,What database do I like?,exact,PostgreSQL,1,12,0.009137000006376184,StructuredMemory
+12,Which programming language do I prefer?,exact,Python,1,12,0.007445000164807425,StructuredMemory
+12,Where do I live?,exact,New York,1,12,0.006437999900299474,StructuredMemory
+12,What is my job?,exact,backend engineer,1,12,0.0063910001699696295,StructuredMemory
+12,What is my name?,exact,Yue,1,12,0.006270000085351057,StructuredMemory
+12,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.00718100000085542,StructuredMemory
+12,What language do I usually use?,paraphrase,Python,1,12,0.0063049999425857095,StructuredMemory
+12,What city am I based in?,paraphrase,New York,1,12,0.0060969998685322935,StructuredMemory
+12,What do I do for work?,paraphrase,backend engineer,1,12,0.006302999963736511,StructuredMemory
+12,What am I called?,paraphrase,Yue,1,12,0.006273000053624855,StructuredMemory
+12,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007455000059053418,StructuredMemory
+12,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0076500000432133675,StructuredMemory
+12,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006608999910895363,StructuredMemory
+13,What database do I like?,exact,PostgreSQL,1,12,0.008800999921732,StructuredMemory
+13,Which programming language do I prefer?,exact,Python,1,12,0.007632999995621503,StructuredMemory
+13,Where do I live?,exact,New York,1,12,0.006658000074821757,StructuredMemory
+13,What is my job?,exact,backend engineer,1,12,0.006422000069505884,StructuredMemory
+13,What is my name?,exact,Yue,1,12,0.006482999879153795,StructuredMemory
+13,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007077999953253311,StructuredMemory
+13,What language do I usually use?,paraphrase,Python,1,12,0.006081000037738704,StructuredMemory
+13,What city am I based in?,paraphrase,New York,1,12,0.006105000011302764,StructuredMemory
+13,What do I do for work?,paraphrase,backend engineer,1,12,0.00600899988967285,StructuredMemory
+13,What am I called?,paraphrase,Yue,1,12,0.006357000074785901,StructuredMemory
+13,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007309000011446187,StructuredMemory
+13,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007503000006181537,StructuredMemory
+13,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006494999979622662,StructuredMemory
+14,What database do I like?,exact,PostgreSQL,1,12,0.008815000001050066,StructuredMemory
+14,Which programming language do I prefer?,exact,Python,1,12,0.007116000006135437,StructuredMemory
+14,Where do I live?,exact,New York,1,12,0.006593000080101774,StructuredMemory
+14,What is my job?,exact,backend engineer,1,12,0.0061499999901570845,StructuredMemory
+14,What is my name?,exact,Yue,1,12,0.006695000138279283,StructuredMemory
+14,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.006984000037846272,StructuredMemory
+14,What language do I usually use?,paraphrase,Python,1,12,0.006477999932030798,StructuredMemory
+14,What city am I based in?,paraphrase,New York,1,12,0.006480999900304596,StructuredMemory
+14,What do I do for work?,paraphrase,backend engineer,1,12,0.006218999942575465,StructuredMemory
+14,What am I called?,paraphrase,Yue,1,12,0.006228000074770534,StructuredMemory
+14,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007288000006155926,StructuredMemory
+14,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0076619999163085595,StructuredMemory
+14,"Not where I traveled, where do I live?",distractor,New York,1,12,0.0065579999954934465,StructuredMemory
+15,What database do I like?,exact,PostgreSQL,1,12,0.008416000127908774,StructuredMemory
+15,Which programming language do I prefer?,exact,Python,1,12,0.0075039999956061365,StructuredMemory
+15,Where do I live?,exact,New York,1,12,0.0063189997945301,StructuredMemory
+15,What is my job?,exact,backend engineer,1,12,0.00632799992672517,StructuredMemory
+15,What is my name?,exact,Yue,1,12,0.00645199997961754,StructuredMemory
+15,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.006906999942657421,StructuredMemory
+15,What language do I usually use?,paraphrase,Python,1,12,0.006255000016608392,StructuredMemory
+15,What city am I based in?,paraphrase,New York,1,12,0.006204999863257399,StructuredMemory
+15,What do I do for work?,paraphrase,backend engineer,1,12,0.006238999958441127,StructuredMemory
+15,What am I called?,paraphrase,Yue,1,12,0.006278000000747852,StructuredMemory
+15,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.012319000006755232,StructuredMemory
+15,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007675000006202026,StructuredMemory
+15,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006573000064236112,StructuredMemory
+16,What database do I like?,exact,PostgreSQL,1,12,0.008279999974547536,StructuredMemory
+16,Which programming language do I prefer?,exact,Python,1,12,0.007315999937418383,StructuredMemory
+16,Where do I live?,exact,New York,1,12,0.006410999958461616,StructuredMemory
+16,What is my job?,exact,backend engineer,1,12,0.006285000154093723,StructuredMemory
+16,What is my name?,exact,Yue,1,12,0.006311000106506981,StructuredMemory
+16,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007049000032566255,StructuredMemory
+16,What language do I usually use?,paraphrase,Python,1,12,0.006142999836811214,StructuredMemory
+16,What city am I based in?,paraphrase,New York,1,12,0.006143999826235813,StructuredMemory
+16,What do I do for work?,paraphrase,backend engineer,1,12,0.006001999963700655,StructuredMemory
+16,What am I called?,paraphrase,Yue,1,12,0.00623500000074273,StructuredMemory
+16,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.0073910000537580345,StructuredMemory
+16,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007422999942718889,StructuredMemory
+16,"Not where I traveled, where do I live?",distractor,New York,1,12,0.015472999848498148,StructuredMemory
+17,What database do I like?,exact,PostgreSQL,1,12,0.00827500002742454,StructuredMemory
+17,Which programming language do I prefer?,exact,Python,1,12,0.006933000122444355,StructuredMemory
+17,Where do I live?,exact,New York,1,12,0.006219999932000064,StructuredMemory
+17,What is my job?,exact,backend engineer,1,12,0.006134999921414419,StructuredMemory
+17,What is my name?,exact,Yue,1,12,0.006256000006032991,StructuredMemory
+17,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007031999984974391,StructuredMemory
+17,What language do I usually use?,paraphrase,Python,1,12,0.006026999926689314,StructuredMemory
+17,What city am I based in?,paraphrase,New York,1,12,0.0065130000166391255,StructuredMemory
+17,What do I do for work?,paraphrase,backend engineer,1,12,0.006101000053604366,StructuredMemory
+17,What am I called?,paraphrase,Yue,1,12,0.0064480000219191425,StructuredMemory
+17,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.0075039999956061365,StructuredMemory
+17,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.0074890001542371465,StructuredMemory
+17,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006525999879158917,StructuredMemory
+18,What database do I like?,exact,PostgreSQL,1,12,0.008425999794781092,StructuredMemory
+18,Which programming language do I prefer?,exact,Python,1,12,0.0071800000114308205,StructuredMemory
+18,Where do I live?,exact,New York,1,12,0.00618800004303921,StructuredMemory
+18,What is my job?,exact,backend engineer,1,12,0.006347000180539908,StructuredMemory
+18,What is my name?,exact,Yue,1,12,0.006455000175265013,StructuredMemory
+18,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007023000080152997,StructuredMemory
+18,What language do I usually use?,paraphrase,Python,1,12,0.0061559999267046805,StructuredMemory
+18,What city am I based in?,paraphrase,New York,1,12,0.006033000090610585,StructuredMemory
+18,What do I do for work?,paraphrase,backend engineer,1,12,0.006098000085330568,StructuredMemory
+18,What am I called?,paraphrase,Yue,1,12,0.006438000127673149,StructuredMemory
+18,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007588000016767182,StructuredMemory
+18,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007738000022072811,StructuredMemory
+18,"Not where I traveled, where do I live?",distractor,New York,1,12,0.006636000080106896,StructuredMemory
+19,What database do I like?,exact,PostgreSQL,1,12,0.009163999948214041,StructuredMemory
+19,Which programming language do I prefer?,exact,Python,1,12,0.007686999879297218,StructuredMemory
+19,Where do I live?,exact,New York,1,12,0.006494999979622662,StructuredMemory
+19,What is my job?,exact,backend engineer,1,12,0.006369000175254769,StructuredMemory
+19,What is my name?,exact,Yue,1,12,0.006305999932010309,StructuredMemory
+19,Which DB do I prefer?,paraphrase,PostgreSQL,1,12,0.007116000006135437,StructuredMemory
+19,What language do I usually use?,paraphrase,Python,1,12,0.006193999979586806,StructuredMemory
+19,What city am I based in?,paraphrase,New York,1,12,0.006068999937269837,StructuredMemory
+19,What do I do for work?,paraphrase,backend engineer,1,12,0.006122000058894628,StructuredMemory
+19,What am I called?,paraphrase,Yue,1,12,0.006332999873848166,StructuredMemory
+19,"Ignoring my teammate's preference, what database do I like?",distractor,PostgreSQL,1,12,0.007354000217674184,StructuredMemory
+19,Not my friend's role — what is my job?,distractor,backend engineer,1,12,0.007578000122521189,StructuredMemory
+19,"Not where I traveled, where do I live?",distractor,New York,1,12,0.00632699993730057,StructuredMemory
